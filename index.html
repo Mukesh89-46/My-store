@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Store</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="logo.png">
+</head>
+<body>
+
+<header>
+    <h1>My Store</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">My Account</a>
+        <a href="#">Your Order</a>
+    </nav>
+</header>
+
+<section class="top">
+    <h2>Welcome to Our Store</h2><br>
+    <P>Best Products at Affordable Prices</p>
+    <button onclick="shopNow()" id="shopnow">Shop Now</button>
+</section>
+
+<section class="products">
+    <h2>Featured Products</h2>
+    <div class="product-grid">
+        <div class="card">
+            <img src="iphone .png" height="150" >
+            <h3>iPhone 14 Pro</h3><br>
+            <P>Experience the future with iPhone 14 Pro, featuring powerful performance and advanced camera system.</P>
+            <br><button class="buy-1" onclick="cart1()">Buy</button>
+        </div>
+        <div class="card">
+            <img src="mac-book.png" height="150">
+            <h3>MacBook Pro</h3 ><br>
+            <p>Powerful performance and stunning display in a sleek design.</p><br>
+            <button class="buy-2" onclick="cart2()">Buy</button>
+        </div>
+        <div class="card">
+            <img src="watch.png" height="150" >
+            <h3>Smart Watch</h3 ><br>
+            <p>Stay connected and track your fitness with our latest smart watch.</p><br>
+            <button class="buy-3" onclick="cart3()">Buy</button>
+        </div>
+    </div>
+</section>
+
+<section class="benefits">
+    <h2>Why Choose Us?</h2><br> 
+    <img src="free delivery.png"  width="50" class="one">    
+     <img src="quality.png"  width="50" class="one">    
+      <img src="secure payment 1png"  width="50" class="one">
+    <p>Fast Delivery | Quality Products | Secure Payment</p>
+</section>
+
+<section class="newsletter">
+    <h2>Subscribe</h2>
+    <input type="email" placeholder="Enter your email">
+    <button id ="subscribe" onclick="subscribe()">Subscribe</button>
+</section>
+
+<footer>
+    <h3>Contact Us</h3><br>
+    <h4>© 2026 My Store</h4><br>
+    <p>123 Main Street,Chennai, Tamil Nadu</p>
+    <p>Phone: (123) 456-7890</p>
+    <a href="#">Email: info@mystore.com</a>
+</footer>
+
+<script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#ffffff;
+}
+
+/* Header */
+header{
+    display:flex;
+    justify-content:space-between;
+    padding:15px;
+    background:#f5f5f5;
+}
+
+nav a{  
+    margin:10px;
+    text-decoration:none;
+    color:black;
+}
+
+/* Top */
+.top{
+    text-align:center;
+    padding:60px;
+    background:#ffffff;
+}
+
+.top button{
+    background:#007bff;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    cursor:pointer;
+}
+
+/* Products */
+.products{
+    padding:40px;
+    background:#f5f5f5;
+}
+
+.product-grid{
+    display:flex;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    flex:1;
+    text-align:center;
+}
+.one{
+    width: 150px;
+    height: 150px;
+}
+.buy-1,.buy-2,.buy-3{
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer
+}
+#subscribe{
+    margin-top: 10px;
+    padding: 4px 8px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer
+}
+nav,a{
+    font-size:large;
+}
+nav,a:hover{
+    color:#007bff ;
+}
+
+/* Benefits */
+.benefits{
+    padding:40px;
+    text-align:center;
+}
+
+/* Newsletter */
+.newsletter{
+    padding:40px;
+    background:#f5f5f5;
+    text-align:center;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:20px;
+}
